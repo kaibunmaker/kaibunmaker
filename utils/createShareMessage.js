@@ -1,6 +1,6 @@
 // @ts-check
 
-import { render } from 'mustache'
+import Mustache from 'mustache'
 
 /**
  * @param {string} template
@@ -8,7 +8,7 @@ import { render } from 'mustache'
  * @returns {string}
  */
 export default function (template, data) {
-  return render(template, {
+  return Mustache.render(template, {
     title: data.title,
     url: data.url
   })

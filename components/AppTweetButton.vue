@@ -1,9 +1,9 @@
 <template>
   <v-btn
     :color="color"
-    dark
+    class="text-white align-self-center"
     @click="open">
-    <v-icon left>fab fa-twitter</v-icon>
+    <i class="fab fa-twitter me-2" aria-hidden="true" />
     {{ $t('TWEET') }}
   </v-btn>
 </template>

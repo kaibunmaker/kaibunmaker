@@ -1,24 +1,11 @@
 <template>
   <v-text-field
-    :value="value"
+    v-model="text"
     :label="$t('INPUT')"
-    solo
-    autofocus
-    @input="updateValue"/>
+    variant="solo"
+    autofocus />
 </template>
 
-<script>
-export default {
-  props: {
-    value: {
-      type: String,
-      required: true
-    }
-  },
-  methods: {
-    updateValue (value) {
-      this.$emit('input', value)
-    }
-  }
-}
+<script setup>
+const text = defineModel({ type: String, required: true })
 </script>

@@ -1,15 +1,9 @@
-import Vue from 'vue'
-import Vuetify from 'vuetify'
-import colors from 'vuetify/es5/util/colors'
+import { createVuetify } from 'vuetify'
+import { VApp, VBtn, VCheckbox, VContainer, VFooter, VMain, VTextarea, VTextField } from 'vuetify/components'
 
-Vue.use(Vuetify, {
-  theme: {
-    primary: '#121212', // a color that is not in the material colors palette
-    accent: colors.grey.darken3,
-    secondary: colors.amber.darken3,
-    info: colors.teal.lighten1,
-    warning: colors.amber.base,
-    error: colors.deepOrange.accent4,
-    success: colors.green.accent3
-  }
+export default defineNuxtPlugin(({ vueApp }) => {
+  vueApp.use(createVuetify({
+    components: { VApp, VBtn, VCheckbox, VContainer, VFooter, VMain, VTextarea, VTextField },
+    theme: { defaultTheme: 'light' }
+  }))
 })

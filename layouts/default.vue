@@ -1,25 +1,13 @@
 <template>
   <v-app id="app">
-    <v-content>
-      <v-container
-        grid-list-xl
-        text-xs-center>
-        <nuxt />
+    <v-main>
+      <v-container class="text-center">
+        <slot />
       </v-container>
-    </v-content>
-    <app-footer />
+    </v-main>
+    <AppFooter />
   </v-app>
 </template>
-
-<script>
-import AppFooter from '~/components/AppFooter'
-
-export default {
-  components: {
-    AppFooter
-  }
-}
-</script>
 
 <style lang="scss">
 #app {
