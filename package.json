@@ -24,7 +24,7 @@
     "@markuplint/vue-spec": "4.5.18",
     "@vite-pwa/nuxt": "2.0.4",
     "markuplint": "4.11.8",
-    "npm-run-all2": "6.1.1",
+    "npm-run-all2": "6.1.2",
     "sass": "1.87.0"
   }
 }
