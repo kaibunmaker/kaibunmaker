@@ -86,3 +86,4 @@ config.json
 
 # PWA
 sw.*
+!deploy-preview/sw.js

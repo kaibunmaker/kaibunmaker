@@ -1,5 +1,5 @@
 <template>
-  <div class="d-flex flex-column ga-3">
+  <div class="d-flex flex-column ga-6">
     <AppTitle />
     <div>
       <AppInput v-model="text" />
@@ -21,11 +21,13 @@ const { public: { siteUrl } } = useRuntimeConfig()
 const text = ref('')
 const repeat = ref(false)
 
-watch(() => route.query.status, (status) => {
-  const form = createFormData(status)
-  text.value = form.text
-  repeat.value = form.repeat
-}, { immediate: true })
+onMounted(() => {
+  watch(() => route.query.status, (status) => {
+    const form = createFormData(status)
+    text.value = form.text
+    repeat.value = form.repeat
+  }, { immediate: true })
+})
 
 const palindrome = computed(() => text.value ? createPalindrome(text.value, repeat.value) : '')
 const shareUrl = computed(() => {

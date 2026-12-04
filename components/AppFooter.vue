@@ -14,7 +14,7 @@
             rel="noopener noreferrer">{{ $t('FOOTER_CREATOR_LABEL') }}</a>
         </template>
       </i18n-t>
-      <span>-</span>
+      <span class="mx-1">-</span>
       <i18n-t
         tag="span"
         keypath="FOOTER_HOSTING_SITE"
@@ -32,6 +32,11 @@
 
 <style lang="scss" scoped>
 .app-footer {
+  flex: none;
+  min-height: 36px;
+  padding: 0 16px;
+  font-size: 14px;
+
   a {
     color: inherit;
     text-decoration: inherit;

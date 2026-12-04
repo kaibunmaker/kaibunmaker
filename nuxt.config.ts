@@ -17,9 +17,10 @@ if (!siteUrl.pathname.endsWith('/')) {
   siteUrl.pathname += '/'
 }
 
+const isDeployPreview = process.env.CONTEXT === 'deploy-preview'
+
 export default defineNuxtConfig({
   compatibilityDate: '2024-04-03',
-  ssr: false,
   app: {
     baseURL: siteUrl.pathname,
     head: {
@@ -59,7 +60,12 @@ export default defineNuxtConfig({
     transpile: ['vuetify']
   },
   modules: ['@vite-pwa/nuxt'],
+  nitro: {
+    // Serve the replacement worker at the same URL as the old preview worker.
+    publicAssets: isDeployPreview ? [{ dir: 'deploy-preview' }] : []
+  },
   pwa: {
+    disable: isDeployPreview,
     base: siteUrl.pathname,
     scope: siteUrl.pathname,
     client: { registerPlugin: true },
