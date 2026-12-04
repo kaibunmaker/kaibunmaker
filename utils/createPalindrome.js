@@ -1,7 +1,7 @@
 // @ts-check
 
 // @ts-ignore
-import reverseString from '~/modules/reverseString'
+import reverseString from '~/utils/reverseString'
 
 /**
  * @param {string} text

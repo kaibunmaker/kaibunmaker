@@ -12,6 +12,7 @@ $absolute-font-size: 84px; //NOTE: $absolute-font-size >= (window.innerWidth == 
 .app-title {
   font-family: "Noto Serif JP", serif;
   font-size: $absolute-font-size;
+  margin: 0;
 
   a {
     color: inherit;

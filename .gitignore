@@ -67,6 +67,7 @@ typings/
 
 # nuxt.js build output
 .nuxt
+.output
 
 # Nuxt generate
 dist
@@ -85,3 +86,4 @@ config.json
 
 # PWA
 sw.*
+!deploy-preview/sw.js

@@ -6,30 +6,25 @@
   "private": true,
   "scripts": {
     "build": "nuxt build",
-    "dev": "nuxt",
+    "dev": "nuxt dev",
     "generate": "nuxt generate",
     "lint": "npm-run-all -p lint:*",
     "lint:html": "markuplint \"**/*.{html,vue}\"",
-    "start": "nuxt start"
+    "start": "nuxt preview"
   },
   "dependencies": {
-    "cross-env": "7.0.3",
-    "nuxt": "2.17.3",
-    "vuetify": "1.5.24"
+    "mustache": "4.2.0",
+    "nuxt": "4.7.0",
+    "vue": "3.5.46",
+    "vue-i18n": "11.4.24",
+    "vuetify": "4.3.5"
   },
   "devDependencies": {
-    "@markuplint/vue-parser": "3.12.0",
-    "@markuplint/vue-spec": "3.13.0",
-    "@nuxtjs/google-analytics": "2.4.0",
-    "@nuxtjs/pwa": "3.3.5",
-    "markuplint": "3.15.0",
-    "mustache": "4.2.0",
-    "nodemon": "3.0.3",
+    "@markuplint/vue-parser": "4.6.18",
+    "@markuplint/vue-spec": "4.5.18",
+    "@vite-pwa/nuxt": "2.0.4",
+    "markuplint": "4.11.8",
     "npm-run-all2": "6.1.1",
-    "nuxt-i18n": "6.28.1",
-    "sass": "1.70.0",
-    "sass-loader": "10.5.2",
-    "stylus": "0.62.0",
-    "stylus-loader": "4.3.3"
+    "sass": "1.87.0"
   }
 }

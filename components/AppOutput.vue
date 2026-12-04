@@ -1,8 +1,9 @@
 <template>
   <v-textarea
-    :value="value"
+    :model-value="value"
     readonly
-    outline
+    variant="outlined"
+    aria-label="回文"
     auto-grow
     counter/>
 </template>

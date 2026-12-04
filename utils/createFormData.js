@@ -1,9 +1,9 @@
 // @ts-check
 
 // @ts-ignore
-import isPalindrome from '~/modules/isPalindrome'
+import isPalindrome from '~/utils/isPalindrome'
 // @ts-ignore
-import parsePalindrome from '~/modules/parsePalindrome'
+import parsePalindrome from '~/utils/parsePalindrome'
 
 /**
  * @param {string} value
