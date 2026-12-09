@@ -1,3 +1,6 @@
+import type { ModuleOptions as PwaModuleOptions } from '@vite-pwa/nuxt'
+import type { NuxtConfig } from 'nuxt/config'
+import { defineNuxtConfig } from 'nuxt/config'
 import { existsSync, readFileSync } from 'node:fs'
 import defaults from './config.sample.json'
 import messages from './lang/ja.json'
@@ -6,10 +9,10 @@ const configPath = new URL('./config.json', import.meta.url)
 const config = existsSync(configPath)
   ? { ...defaults, ...JSON.parse(readFileSync(configPath, 'utf8')) }
   : {
-      BASE_DIR: process.env.BASE_DIR || defaults.BASE_DIR,
-      TWITTER_ID: process.env.TWITTER_ID || defaults.TWITTER_ID,
-      OG_IMAGE_PATH: process.env.OG_IMAGE_PATH || defaults.OG_IMAGE_PATH,
-      ORIGIN: process.env.ORIGIN || defaults.ORIGIN
+      BASE_DIR: process.env['BASE_DIR'] || defaults.BASE_DIR,
+      TWITTER_ID: process.env['TWITTER_ID'] || defaults.TWITTER_ID,
+      OG_IMAGE_PATH: process.env['OG_IMAGE_PATH'] || defaults.OG_IMAGE_PATH,
+      ORIGIN: process.env['ORIGIN'] || defaults.ORIGIN
     }
 
 const siteUrl = new URL(config.BASE_DIR, config.ORIGIN)
@@ -17,9 +20,9 @@ if (!siteUrl.pathname.endsWith('/')) {
   siteUrl.pathname += '/'
 }
 
-const isDeployPreview = process.env.CONTEXT === 'deploy-preview'
+const isDeployPreview = process.env['CONTEXT'] === 'deploy-preview'
 
-export default defineNuxtConfig({
+const nuxtConfig = {
   compatibilityDate: '2024-04-03',
   app: {
     baseURL: siteUrl.pathname,
@@ -84,4 +87,6 @@ export default defineNuxtConfig({
       ]
     }
   }
-})
+} satisfies NuxtConfig & { pwa: Partial<PwaModuleOptions> }
+
+export default defineNuxtConfig(nuxtConfig)
