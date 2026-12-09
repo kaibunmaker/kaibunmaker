@@ -1,0 +1,16 @@
+{
+  "extends": [
+    "@tsconfig/bases/strictest",
+    "@tsconfig/bases/node22"
+  ],
+  "compilerOptions": {
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "noEmit": true
+  },
+  "include": [
+    "nuxt.config.ts",
+    ".nuxt/nuxt.d.ts"
+  ]
+}
