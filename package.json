@@ -5,6 +5,7 @@
   "author": "Munieru",
   "private": true,
   "scripts": {
+    "lint:lockfile": "lockfile-lint",
     "lint:secrets": "secretlint \"**/*\"",
     "build": "nuxt build",
     "dev": "nuxt dev",
@@ -27,6 +28,7 @@
     "@tsconfig/bases": "1.0.30",
     "@types/node": "22.20.7",
     "@vite-pwa/nuxt": "2.0.4",
+    "lockfile-lint": "5.1.1",
     "markuplint": "4.11.8",
     "npm-run-all2": "6.1.1",
     "sass": "1.87.0",
