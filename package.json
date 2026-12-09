@@ -5,6 +5,7 @@
   "author": "Munieru",
   "private": true,
   "scripts": {
+    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'",
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
@@ -29,6 +30,7 @@
     "markuplint": "4.11.8",
     "npm-run-all2": "6.1.1",
     "sass": "1.87.0",
+    "secretlint": "14.1.0",
     "typescript": "5.9.3",
     "vue-tsc": "3.2.5"
   }
