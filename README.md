@@ -25,20 +25,27 @@ $ yarn install
 $ cp config.sample.json config.json
 ```
 
-作成した`config.json`ファイルに以下の内容を入力してください。
+以下の設定例を参考に、作成した `config.json` の値を変更してください。
 
-<!-- automd:config-table -->
+<!-- automd:file src=/config.sample.json code lang=json no-name -->
 
-|キー|説明|例|
-|---|---|---|
-|`BASE_DIR`|デプロイ先のベースディレクトリ|`/`|
-|`TWITTER_ID`|TwitterのID|`munieru_jp`|
-|`OG_IMAGE_PATH`|OGP画像のパス|`favicon-256x256.png`|
-|`ORIGIN`|デプロイ先のオリジン|`http://localhost:3000/`|
+```json
+{
+  "BASE_DIR": "/",
+  "TWITTER_ID": "munieru_jp",
+  "OG_IMAGE_PATH": "favicon-256x256.png",
+  "ORIGIN": "http://localhost:3000/"
+}
+```
 
 <!-- /automd -->
 
-`config.sample.json` を変更したら、`npm run docs:generate` で設定表を更新します。
+- `BASE_DIR` はデプロイ先のベースディレクトリです。
+- `TWITTER_ID` は Twitter の ID です。
+- `OG_IMAGE_PATH` は OGP 画像のパスです。
+- `ORIGIN` はデプロイ先のオリジンです。
+
+`config.sample.json` を変更したら、`npm run docs:generate` で README の設定例を更新します。
 
 静的サイトは `npm run generate` で `.output/public` に生成されます。
 

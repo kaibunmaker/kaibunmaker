@@ -9,7 +9,7 @@
     "lint:secrets": "secretlint \"**/*\"",
     "build": "nuxt build",
     "dev": "nuxt dev",
-    "docs:generate": "node scripts/update-readme.mjs",
+    "docs:generate": "automd --input README.md",
     "generate": "nuxt generate",
     "lint": "npm-run-all -p lint:*",
     "lint:html": "markuplint \"**/*.{html,vue}\"",
