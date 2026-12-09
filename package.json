@@ -26,7 +26,7 @@
     "@markuplint/vue-parser": "4.6.18",
     "@markuplint/vue-spec": "4.5.18",
     "@tsconfig/bases": "1.0.30",
-    "@types/node": "22.20.7",
+    "@types/node": "26.6.11",
     "@vite-pwa/nuxt": "2.0.4",
     "lockfile-lint": "5.1.1",
     "markuplint": "4.11.8",
