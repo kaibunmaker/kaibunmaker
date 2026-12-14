@@ -30,7 +30,7 @@
     "@vite-pwa/nuxt": "2.0.4",
     "lockfile-lint": "5.1.1",
     "markuplint": "4.11.8",
-    "npm-run-all2": "6.1.1",
+    "npm-run-all2": "6.2.6",
     "sass": "1.87.0",
     "secretlint": "14.1.0",
     "typescript": "5.9.3",
