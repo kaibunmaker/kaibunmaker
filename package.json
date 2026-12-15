@@ -23,7 +23,7 @@
     "vuetify": "4.3.5"
   },
   "devDependencies": {
-    "@markuplint/vue-parser": "4.6.18",
+    "@markuplint/vue-parser": "4.6.23",
     "@markuplint/vue-spec": "4.5.18",
     "@tsconfig/bases": "1.0.30",
     "@types/node": "26.6.11",
