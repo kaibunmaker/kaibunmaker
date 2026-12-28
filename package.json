@@ -22,6 +22,24 @@
     "vue-i18n": "11.4.27",
     "vuetify": "4.3.7"
   },
+  "packageManager": "npm@12.2.3",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=26.15.1 <27",
+      "onFail": "error"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": ">=12.2.3 <13",
+      "onFail": "error"
+    }
+  },
+  "allowScripts": {
+    "@parcel/watcher": false,
+    "esbuild": false,
+    "fsevents": false
+  },
   "devDependencies": {
     "@markuplint/vue-parser": "4.18.4",
     "@markuplint/vue-spec": "4.18.4",

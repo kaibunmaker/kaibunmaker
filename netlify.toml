@@ -3,4 +3,5 @@
   publish = ".output/public"
 
 [build.environment]
+  NPM_VERSION = "12.2.3"
   NITRO_PRESET = "static"
