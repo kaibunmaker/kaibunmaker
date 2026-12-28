@@ -22,6 +22,24 @@
     "vue-i18n": "11.4.27",
     "vuetify": "4.3.7"
   },
+  "packageManager": "npm@12.2.3",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=26.6.0 <27",
+      "onFail": "error"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": ">=12.2.3 <13",
+      "onFail": "error"
+    }
+  },
+  "allowScripts": {
+    "@parcel/watcher": false,
+    "esbuild": false,
+    "fsevents": false
+  },
   "devDependencies": {
     "@markuplint/vue-parser": "4.18.4",
     "@markuplint/vue-spec": "4.18.4",
@@ -33,7 +51,7 @@
     "npm-run-all2": "6.2.6",
     "sass": "1.109.0",
     "secretlint": "14.1.0",
-    "typescript": "5.9.3",
+    "typescript": "6.0.3",
     "vue-tsc": "3.4.3"
   }
 }
