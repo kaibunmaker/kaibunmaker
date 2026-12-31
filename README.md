@@ -1,4 +1,4 @@
-[![Netlify Status](https://api.netlify.com/api/v1/badges/e237d36c-3977-4bd5-b3c7-bc554cedc579/deploy-status)](https://app.netlify.com/sites/kaibunmaker/deploys)
+[![github-pages](https://github.com/kaibunmaker/kaibunmaker/actions/workflows/github-pages.yml/badge.svg)](https://github.com/kaibunmaker/kaibunmaker/actions/workflows/github-pages.yml)
 
 # 回文メーカー
 回文を作成して共有できるサービス
