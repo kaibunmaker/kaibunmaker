@@ -51,7 +51,7 @@
     "npm-run-all2": "8.0.4",
     "sass": "1.109.0",
     "secretlint": "14.1.0",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "vue-tsc": "3.4.5"
   }
 }
