@@ -47,7 +47,7 @@
     "@types/node": "26.6.12",
     "@vite-pwa/nuxt": "2.0.5",
     "lockfile-lint": "5.1.2",
-    "markuplint": "4.18.5",
+    "markuplint": "5.11.0",
     "npm-run-all2": "9.1.0",
     "sass": "1.109.0",
     "secretlint": "14.1.0",
